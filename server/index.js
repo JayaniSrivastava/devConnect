@@ -24,6 +24,16 @@ app.use(
 app.use("/api/users", require("./routes/userRoutes"));
 app.use("/api/posts", require("./routes/postRoutes"));
 
+const path = require("path");
+
+// Serve frontend
+app.use(express.static(path.join(__dirname, "../client/dist")));
+
+// Handle React routing
+app.get("*", (req, res) => {
+  res.sendFile(path.resolve(__dirname, "../client/dist/index.html"));
+});
+
 // test route
 app.get("/", (req, res) => {
   res.send("Server is running 🚀");
