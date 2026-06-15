@@ -1,0 +1,166 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* BODY */
+body {
+  background-color: #f5f7fa;
+  color: #1f2937;
+}
+
+/* MAIN CONTAINER */
+div {
+  max-width: 800px;
+  margin: auto;
+}
+
+/* HEADER */
+h1 {
+  text-align: center;
+  margin: 20px 0;
+  font-weight: 600;
+}
+
+/* USER CARD */
+h2 {
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+p {
+  margin: 5px 0;
+}
+
+/* INPUT FIELD */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+/* BUTTON BASE */
+button {
+  padding: 10px 14px;
+  margin: 5px 5px 5px 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+/* BUTTON COLORS */
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* PRIMARY BUTTON */
+button:nth-of-type(1) {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* DELETE BUTTON */
+button:nth-of-type(2) {
+  background-color: #ef4444;
+  color: white;
+}
+
+/* LIKE BUTTON */
+button:nth-of-type(3) {
+  background-color: #f59e0b;
+  color: white;
+}
+
+/* EDIT BUTTON */
+button:nth-of-type(4) {
+  background-color: #10b981;
+  color: white;
+}
+
+/* LOGOUT BUTTON */
+button:last-of-type {
+  background-color: #111827;
+  color: white;
+}
+
+/* POSTS SECTION */
+h3 {
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+/* POST CARD */
+div[key] {
+  background-color: white;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 15px 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: 0.2s;
+}
+
+div[key]:hover {
+  transform: translateY(-3px);
+}
+
+/* POST AUTHOR */
+h4 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+/* COMMENT INPUT */
+input[placeholder="write a comment.."] {
+  margin-top: 10px;
+}
+
+/* COMMENT TEXT */
+div > div > div {
+  background-color: #f1f5f9;
+  padding: 8px;
+  border-radius: 6px;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+/* COMMENT DELETE BUTTON */
+div button[style] {
+  background-color: transparent;
+  color: #ef4444;
+  font-size: 12px;
+}
+
+/* LOADING TEXT */
+p:only-child {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  div {
+    padding: 10px;
+  }
+
+  button {
+    width: 100%;
+    margin-top: 5px;
+  }
+}
